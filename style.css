@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background-color: #2a2a72;
+}
+
+.info-github {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.search {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.search input {
+  width: 90%;
+  height: 50px;
+  padding: 1rem;
+  background-color: #4c2885;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+}
+
+.search input:focus {
+  outline: none;
+}
+
+.user-detail {
+  background-color: #4c2885;
+  width: 90%;
+  height: 500px;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.user-img {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.user-img img {
+  border: 5px solid #2a2a72;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+.user-info {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+}
+
+.user-name {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.user-null {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.user-follow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.user-repositores {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.user-repositores-app {
+  background-color: #2a2a72;
+  padding: 3px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.hidden{
+    display: none;
+}
+
+@media screen and (min-width: 550px) {
+  .user-detail{
+    flex-direction: row;
+    align-items: center;
+    height: 350px;
+  }
+
+  .user-img{
+    width: 40%;
+  }
+
+  .user-info{
+   width: 60%;
+   align-items: start;
+   gap: 1rem;
+  }
+}
+
+@media screen and (min-width: 700px) {
+
+  .user-img{
+    width: 30%;
+  }
+
+  .user-info{
+   width: 70%;
+   padding: 2rem;
+   gap: 10px;
+  }
+
+  .user-follow{
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .user-repositores{
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+
+@media screen and (min-width: 800px) {
+
+  .search{
+    width: 700px;
+  }
+
+  .user-detail{
+    height: 300px;
+  }
+  .user-img{
+    width: 30%;
+  }
+
+  .user-info{
+   width: 70%;
+   max-width: 500px;
+  }
+}
+
+
+@media screen and (min-width: 800px) {
+  .user-detail{
+    max-width: 800px;
+  }
+}
